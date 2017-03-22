@@ -1,3 +1,3 @@
-#Welcome to the OpticTradeBot wiki!#
+# Welcome to the OpticTradeBot wiki! 
 
 Here you will find
