@@ -31,7 +31,7 @@ Go to the Settings page (via the button or menu bar). Set the SteamID64 of the b
 
 'Custom Config' and 'Item Config' must be checked or the bot can not check trade offer items.
 
-The 'View Config' button takes you to the config directory (C:\OpticTradeBot\config) of the bot, to see where all the bots config is. The 'View Logs' button opens the log file (C:\OpticTradeBot\Log.txt) of the bots actions.
+The 'View Config' button takes you to the config directory at `C:\OpticTradeBot\config` of the bot, to see where all the bots config is. The 'View Logs' button opens the log file `C:\OpticTradeBot\Log.txt` of the bots actions.
 
 Once you have modified with any settings, make sure to hit 'Save' to save them. If you made a mistake or want to wipe everything, press 'Reset' (this does not wipe item config to avoid accidents).
 
