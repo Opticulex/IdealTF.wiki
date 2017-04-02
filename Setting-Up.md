@@ -31,14 +31,14 @@ Go to the Settings page (via the button or menu bar). Set the SteamID64 of the b
 
 'Custom Config' and 'Item Config' must be checked or the bot can not check trade offer items.
 
-The 'View Config' button takes you to the [config directory](C:\OpticTradeBot\config) of the bot, to see where all the bots config is. The 'View Logs' button opens the [log file](C:\OpticTradeBot\Log.txt) of the bots actions.
+The 'View Config' button takes you to the config directory (C:\OpticTradeBot\config) of the bot, to see where all the bots config is. The 'View Logs' button opens the log file (C:\OpticTradeBot\Log.txt) of the bots actions.
 
 Once you have modified with any settings, make sure to hit 'Save' to save them. If you made a mistake or want to wipe everything, press 'Reset' (this does not wipe item config to avoid accidents).
 
 
 ## Setting up the Item Config
 
-By now the bot should be able to run, but it can't detect any items in a trade! To fix this go to Settings > Item Config. You should see four entries, '5000', '5001', '5002' and '5021'. These correspond to the official itemID's of TF2 Items. The index can be found [here](C:\OpticTradeBot\config\itemconfig\item_index.txt) locally or online [here](https://wiki.alliedmods.net/Team_fortress_2_item_definition_indexes). The buttons are pretty self-explanatory and you can view the config in [this](C:\OpticTradeBot\config\itemconfig) folder (all the .bat files).
+By now the bot should be able to run, but it can't detect any items in a trade! To fix this go to Settings > Item Config. You should see four entries, '5000', '5001', '5002' and '5021'. These correspond to the official itemID's of TF2 Items. The index can be found at `C:\OpticTradeBot\config\itemconfig\item_index.txt` locally or online [here](https://wiki.alliedmods.net/Team_fortress_2_item_definition_indexes). The buttons are pretty self-explanatory and you can view the config in the `C:\OpticTradeBot\config\itemconfig` folder (all the .bat files).
 
 **Note**
 
