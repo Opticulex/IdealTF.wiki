@@ -42,4 +42,9 @@ By now the bot should be able to run, but it can't detect any items in a trade! 
 
 **Note**
 
-The bot scans for all 9000 config entries. If it finds an entry, it takes between 0.10 an 1 second to check for that item in the trade. As you can imagine, having all 9000 items in the config would make the bot useless. Only store the configs of the items you're actually trading!
+The bot scans for all 9000 possible config entries. It can scan 1000 empty entries in 20 seconds. If it finds an entry, it takes between 0.1 and 0.8 seconds to check for that item in the trade. As you can imagine, having all 9000 items in the config would make the bot take hours to scan it. Only store the configs of the items you're actually trading!
+
+## Starting the bot
+
+[TBD]
+
