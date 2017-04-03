@@ -42,9 +42,11 @@ By now the bot should be able to run, but it can't detect any items in a trade! 
 
 These correspond to the official itemID's of TF2 Items. (5000=scrap, 5001=reclaimed, 5002=ref, 5021=key) The index can be found at `C:\OpticTradeBot\config\itemconfig\item_index.txt` locally or online [here](https://wiki.alliedmods.net/Team_fortress_2_item_definition_indexes). The buttons are pretty self-explanatory and you can view the config in the `C:\OpticTradeBot\config\itemconfig` folder (all the .bat files).
 
-**Note**
+**Notes:**
 
 The bot scans for all (about) 9000 possible config entries. It can scan 1000 empty entries in about 20 seconds. If it finds an entry, it takes between 0.1 and 0.8 seconds to check for that item in the trade. As you can imagine, having all 9000 items in the config would make the bot take hours to scan it. Only store the configs of the items you're actually trading!
+
+The four item id's above (5000,5001,5002,5021) are automatically updated when you start the launcher.
 
 ## Starting the bot
 
