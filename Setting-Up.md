@@ -31,7 +31,7 @@ Go to the Settings page (via the button or menu bar). Set the SteamID64 of the b
 
 'Custom Config' and 'Item Config' must be checked or the bot can not check trade offer items.
 
-The 'View Config' button takes you to the config directory at `C:\OpticTradeBot\config` of the bot, to see where all the bots config is. The 'View Logs' button opens the log file `C:\OpticTradeBot\Log.txt` of the bots actions.
+The 'View Config' button takes you to the config directory at `C:\OpticTradeBot\config` of the bot, to see where all the bots config is. The 'View Logs' button opens the log file `C:\OpticTradeBot\Log.txt` of the bot's actions.
 
 Once you have modified with any settings, make sure to hit 'Save' to save them. If you made a mistake or want to wipe everything, press 'Reset' (this does not wipe item config to avoid accidents).
 
@@ -44,7 +44,7 @@ These correspond to the official itemID's of TF2 Items. (5000=scrap, 5001=reclai
 
 **Notes:**
 
-The bot scans for all (about) 9000 possible config entries. It can scan 1000 empty entries in about 20 seconds. If it finds an entry, it takes between 0.1 and 0.8 seconds to check for that item in the trade. As you can imagine, having all 9000 items in the config would make the bot take hours to scan it. Only store the configs of the items you're actually trading!
+Only add the item ids of items you are actually trading. If you add many unnecessary entries you will drastically slow the bot down.
 
 The four item id's above (5000,5001,5002,5021) are automatically updated when you start the launcher.
 
