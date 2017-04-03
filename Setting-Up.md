@@ -5,10 +5,10 @@ This guide will fully walk you through how to set up the bot.
 ## Getting ready
 
 **Hardware:**
-You will need a spare computer with at least a 1024x768 (1366x768 preffered) display and 2Gb of RAM able to function up to 24 hours a day. A spare laptop or old PC will do. It needs an internet connection and Windows 7 or 10. If you have a higher display you can downsize it in your Display settings.
+You will need a spare computer with at least a 1024x768 (1366x768 preferred) display and 2Gb of RAM able to function up to 24 hours a day. A spare laptop or old PC will do. It needs an internet connection and Windows 7 or 10. If you have a higher display you can downsize it in your Display settings.
 
 **Software:**
-You will need a clean install of the lastest version of OpticTradeBot, Google Chrome, Steam, BlueStacks, AutoHotKey and Administrator access to the computer.
+You will need a clean install of the latest version of OpticTradeBot, Google Chrome, Steam, BlueStacks, AutoHotKey and Administrator access to the computer.
 
 
 ## Pre-launch Setup
@@ -20,7 +20,7 @@ Now you have all that set up, make Chrome launch maximised and place your BlueSt
 
 ## Launching for the first time
 
-Place ALL the files in the C:\OpticTradeBot directory and launch the TradeBotLauncher file. Create a firewall exception for the launcher if required. You can now launch it! The bot usually takes 1 or 2 seconds to download and install updates and update the price database. The button 'Start' begins the bot (do not press until you have set up the bot), 'Stop' halts it and 'Reload' is used to reset temporary files and fix launcher issues. You can access more settings and options in the top menu bar.
+Download the .ZIP file and extract it. Copy the location `...\OpticTradeBot-master.zip\OpticTradeBot-master\OpticTradeBot` to the `C:\OpticTradeBot` directory so that `C:\OpticTradeBot` contains TradeBotLauncher.exe, TradeBot.bat, Log.txt and the folder /config/. Start the Launcher. Create a firewall exception for the launcher if required. You can now launch it! The bot usually takes 1 or 2 seconds to download and install updates and update the price database. The button 'Start' begins the bot (do not press until you have set up the bot), 'Stop' halts it and 'Reload' is used to reset temporary files and fix launcher issues. You can access more settings and options in the top menu bar.
 
 
 ## Setting the settings
