@@ -50,5 +50,10 @@ The four item id's above (5000,5001,5002,5021) are automatically updated when yo
 
 ## Starting the bot
 
-[TBD]
+Once you've set up (mostly) everything you can press 'Start' on the launcher. You will be prompted to login. Please enter the details you have received or sign up if you are new! Logins are required every time you start the bot and are not stored locally. Once you have logged in the bot will start up.
 
+**Notes:**
+
+The login should first ask you for a `username` then `password`. Logins take about 5 seconds. The admins, me (Opticulex) and Shynaio have access to all passwords and usernames so it is *recommended* to use a different password than you use for Steam or any other important account. If your account details are fraudulently changed or stolen you may request a new account (the old one will be removed).
+
+## Troubleshooting
