@@ -1,0 +1,1 @@
+The bot is comprised of four parts. The Launcher, Background Runner, Login and Trade Bot. [TBD]
