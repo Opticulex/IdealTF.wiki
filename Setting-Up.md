@@ -15,7 +15,7 @@ You will need a clean install of the latest version of OpticTradeBot, Google Chr
 
 Once you have the computer up and running with all the programs installed, you will need to make a new Steam Account for the bot with a profile. It must not have a limited account and a Premium Team Fortress 2 account. Set up Steam Mobile Authenticator on BlueStacks (you may have to wait 7 days for the trade hold to go). Install AutoHotKey.
 
-Now you have all that set up, make Chrome launch maximised and place your BlueStacks window in the top right corner on the Confirmations tab. The only places the bot will ever access are your incoming trade offers page, BlueStacks and the actual trade window.
+Now you have all that set up, make Chrome maximised and on your incoming trade offers page and place your BlueStacks window in the top right corner on the Confirmations tab. The only places the bot will ever access are your incoming trade offers page, BlueStacks and the actual trade window.
 
 
 ## Launching for the first time
