@@ -20,7 +20,7 @@ Now you have all that set up, make Chrome maximised and on your incoming trade o
 
 ## Launching for the first time
 
-Download the .ZIP file and extract it. Copy the location `...\OpticTradeBot-master.zip\OpticTradeBot-master\OpticTradeBot` to the `C:\OpticTradeBot` directory so that `C:\OpticTradeBot` contains TradeBotLauncher.exe, TradeBot.bat, Log.txt and the folder /config/. Start the Launcher. Create a firewall exception for the launcher if required. You can now launch it! The bot usually takes 1 or 2 seconds to download and install updates and update the price database. The button 'Start' begins the bot (do not press until you have set up the bot), 'Stop' halts it and 'Reload' is used to reset temporary files and fix launcher issues. You can access more settings and options in the top menu bar.
+Download the .ZIP file and extract it. Copy the location `...\OpticTradeBot-master.zip\OpticTradeBot-master\OpticTradeBot` to the `C:\OpticTradeBot` directory so that `C:\OpticTradeBot` contains TradeBotLauncher.exe, TradeBot.bat, Log.txt and the folder `\config`. Start the Launcher. Create a firewall exception for the launcher if required. You can now launch it! The bot usually takes 1 or 2 seconds to download and install updates and update the price database. The button 'Start' begins the bot (do not press until you have set up the bot), 'Stop' halts it and 'Reload' is used to reset temporary files and fix launcher issues. You can access more settings and options in the top menu bar.
 
 
 ## Setting the settings
