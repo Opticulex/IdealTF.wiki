@@ -23,4 +23,4 @@ If the item you have added will only be traded from your bot (e.g. a hat your se
 
 Only add the item Ids of items you are actually trading. If you add many unnecessary entries you will drastically slow the bot down. If you want to temporarily disable an item from being checked, remove both `call :itemchecker_bot` and `call :itemchecker_user`. This will leave all the configs there, just not check the item.
 
-The four item id's above (5000,5001,5002,5021) are automatically updated when you start the launcher.
+The four item id's above (5000,5001,5002,5021) are automatically updated every few seconds and can not be edited.
