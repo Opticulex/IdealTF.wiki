@@ -35,18 +35,7 @@ The 'View Config' button takes you to the config directory at `C:\OpticTradeBot\
 
 Once you have modified with any settings, make sure to hit 'Save' to save them. If you made a mistake or want to wipe everything, press 'Reset' (this does not wipe item config to avoid accidents).
 
-
-## Setting up the Item Config
-
-By now the bot should be able to run, but it can't detect any items in a trade! To fix this go to Settings > Item Config. You should see four entries, '5000', '5001', '5002' and '5021'.
-
-These correspond to the official itemID's of TF2 Items. (5000=scrap, 5001=reclaimed, 5002=ref, 5021=key) The index can be found at `C:\OpticTradeBot\config\itemconfig\item_index.txt` locally or online [here](https://wiki.alliedmods.net/Team_fortress_2_item_definition_indexes). The buttons are pretty self-explanatory and you can view the config in the `C:\OpticTradeBot\config\itemconfig` folder (all the .bat files).
-
-**Notes:**
-
-Only add the item ids of items you are actually trading. If you add many unnecessary entries you will drastically slow the bot down.
-
-The four item id's above (5000,5001,5002,5021) are automatically updated when you start the launcher.
+### [Make the bot look for items (Item Config)](https://github.com/Opticulex/OpticTradeBot/wiki/Item-Config/)
 
 ## Starting the bot
 
