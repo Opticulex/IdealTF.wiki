@@ -5,7 +5,7 @@ This guide will fully walk you through how to set up the bot.
 ## Getting ready
 
 **Hardware:**
-You will need a spare computer with at least a 1024x768 (1366x768 preferred) display and 2Gb of RAM able to function up to 24 hours a day. A spare laptop or old PC will do. It needs an internet connection and Windows 7 or 10. If you have a higher display you can downsize it in your Display settings.
+You will need a spare computer with at *least* a 1024x768 or 1366x768 display (other resolutions can be set up but are not supported out-of-the-box) and 2GB of RAM able to function up to 24 hours a day. A spare laptop or old PC will do. It needs an internet connection and Windows 10 preferably (7 and 8 will work). If you have a higher display you can downsize it in your Display settings.
 
 **Software:**
 You will need a clean install of the latest version of [OpticTradeBot](https://github.com/Opticulex/OpticTradeBot/releases), [Steam Desktop Authenticator](https://github.com/Jessecar96/SteamDesktopAuthenticator/releases), [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html), [Steam](https://store.steampowered.com/about/), [AutoHotKey](https://autohotkey.com/download/) and Administrator access to the computer.
@@ -13,14 +13,14 @@ You will need a clean install of the latest version of [OpticTradeBot](https://g
 
 ## Pre-launch Setup
 
-Once you have the computer up and running with all the programs installed, you will need to make a new Steam Account for the bot with a profile. It must not have a limited account and a Premium Team Fortress 2 account. Set up Steam Mobile Authenticator on BlueStacks (you may have to wait 7 days for the trade hold to go). Install AutoHotKey.
+Once you have the computer up and running with all the programs installed, you will need to make a new Steam Account for the bot with a profile (or use one an old profile). It must not have a limited account and a Premium Team Fortress 2 account. Set up Steam Desktop Authenticator on the computer (you may have to wait for the trade hold to go). Install AutoHotKey.
 
 Now you have all that set up, make Chrome maximised and on your incoming trade offers page and place your BlueStacks window in the top right corner on the Confirmations tab. The only places the bot will ever access are your incoming trade offers page, BlueStacks and the actual trade window.
 
 
 ## Launching for the first time
 
-Download the .ZIP file and extract it. Copy the location `...\OpticTradeBot-master.zip\OpticTradeBot-master\OpticTradeBot` to the `C:\OpticTradeBot` directory so that `C:\OpticTradeBot` contains TradeBotLauncher.exe, TradeBot.bat, Log.txt and the folder `\config`. Start the Launcher. Create a firewall exception for the launcher if required. You can now launch it! The bot usually takes 1 or 2 seconds to download and install updates and update the price database. The button 'Start' begins the bot (do not press until you have set up the bot), 'Stop' halts it and 'Reload' is used to reset temporary files and fix launcher issues. You can access more settings and options in the top menu bar.
+Download the .ZIP file and extract it. Copy the location `...\OpticTradeBot-master.zip\OpticTradeBot-master\OpticTradeBot` to the `C:\OpticTradeBot` directory so that `C:\OpticTradeBot` contains `TradeBotLauncher.exe`, `TradeBotLogin.exe`, `TradeBotBackground.exe`, `TradeBot.bat`, `Log.txt` and the folder `\config`. Start the Launcher. Create a firewall/antivirus exception for the launcher if required. You can now launch it! The bot usually takes 10 seconds to download and install updates and update the price database. The button 'Start' begins the bot (do not press until you have set up the bot), 'Stop' halts it and 'Reload' is used to reset temporary files and fix launcher issues. You can access more settings and options in the top menu bar.
 
 
 ## Setting the settings
