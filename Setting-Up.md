@@ -8,7 +8,7 @@ This guide will fully walk you through how to set up the bot.
 You will need a spare computer with at least a 1024x768 (1366x768 preferred) display and 2Gb of RAM able to function up to 24 hours a day. A spare laptop or old PC will do. It needs an internet connection and Windows 7 or 10. If you have a higher display you can downsize it in your Display settings.
 
 **Software:**
-You will need a clean install of the latest version of OpticTradeBot, Google Chrome, Steam, BlueStacks, AutoHotKey and Administrator access to the computer.
+You will need a clean install of the latest version of [OpticTradeBot](https://github.com/Opticulex/OpticTradeBot/releases), [Steam Desktop Authenticator](https://github.com/Jessecar96/SteamDesktopAuthenticator/releases), [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html), [Steam](https://store.steampowered.com/about/), [AutoHotKey](https://autohotkey.com/download/) and Administrator access to the computer.
 
 
 ## Pre-launch Setup
