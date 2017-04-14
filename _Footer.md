@@ -1,1 +1,1 @@
-test
+## [Get Latest Release](https://github.com/Opticulex/OpticTradeBot/releases)
