@@ -18,7 +18,7 @@ There is scheduled maintenance under way. If you see this error then we're proba
 
 **Could not connect to login server**
 
-This can often be caused by antivirus or firewall issues or if you click 'Start' too soon after the bot starts. Also, restart the bot and wait for it to load, then, in the top menu bar, go to `Run > Run Updates` and let it redo updates, then launch the bot. This is needed as on some slower or older systems, the bot skips updates for some bizarre reason, forcing you to do them manually. If the error persists try manually deleting `C:\OpticTradeBot\config\serverip.txt` or removing any duplicate IP entries.
+This can often be caused by antivirus or firewall issues or if you click 'Start' too soon after the bot starts. Also, restart the bot and wait for it to load, then, in the top menu bar, go to `Run > Run Updates` and let it redo updates, then launch the bot. This is needed as on some slower or older systems, the bot skips updates for some bizarre reason, forcing you to do them manually. If the error persists try manually deleting `C:\OpticTradeBot\config\serverip.txt` or removing any duplicate IP entries. Also, make sure `C:\OpticTradeBot\config\botfiles\other\temp` exists. This error could just be the servers are actually down without notice.
 
 **Incorrect username or password**
 
