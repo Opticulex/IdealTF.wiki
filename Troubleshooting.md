@@ -1,6 +1,8 @@
 # Troubleshooting errors
 
-You may encounter errors or (hopefully not) bugs and glitches with the bot. Even though every effort has been done to patch and remove bugs, obviously some will remain. Below is a list of types of errors/bugs and how to deal with them:
+You may encounter errors or (hopefully not) bugs and glitches with the bot. Even though every effort has been done to patch and remove bugs, obviously some will remain. Below is a list of types of errors/bugs and how to deal with them.
+
+**Tip!** Use CTRL+F to search for the error you are experiencing.
 
 ## Startup bugs
 
