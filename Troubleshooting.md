@@ -1,8 +1,8 @@
-## Troubleshooting errors
+# Troubleshooting errors
 
 You may encounter errors or (hopefully not) bugs and glitches with the bot. Even though every effort has been done to patch and remove bugs, obviously some will remain. Below is a list of types of errors/bugs and how to deal with them:
 
-### Startup bugs
+## Startup bugs
 
 These are bugs that occur on program startup or login.
 
@@ -26,7 +26,7 @@ This can often be caused by antivirus or firewall issues or if you click 'Start'
 
 Check your username or password carefully and try again. Make sure you have the latest version of the bot as older ones may not have correct login protocols. If you have forgot your password, request it to be reset by contacting us.
 
-### TradeBot bugs
+## TradeBot bugs
 
 These are bugs that happen when the bot is actually running.
 
