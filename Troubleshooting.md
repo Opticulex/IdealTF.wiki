@@ -4,6 +4,8 @@ You may encounter errors or (hopefully not) bugs and glitches with the bot. Even
 
 ### Startup bugs
 
+These are bugs that occur on program startup or login.
+
 **Could not connect to server or internet**
 
 This is usually an error with your computer. Just restart the program as startup can sometimes be slow. If the error persists and does not go away, verify that the trade bot has permission to download files from the internet (not blocked by antivirus or firewall) and you have a valid connection. Also, check that [Neocities](http://status.neocitiesops.net/) is up.
@@ -25,6 +27,8 @@ This can often be caused by antivirus or firewall issues or if you click 'Start'
 Check your username or password carefully and try again. Make sure you have the latest version of the bot as older ones may not have correct login protocols. If you have forgot your password, request it to be reset by contacting us.
 
 ### TradeBot bugs
+
+These are bugs that happen when the bot is actually running.
 
 **Please start the launcher** (err_launcher001)
 
