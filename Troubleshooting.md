@@ -24,3 +24,49 @@ This can often be caused by antivirus or firewall issues or if you click 'Start'
 
 Check your username or password carefully and try again. Make sure you have the latest version of the bot as older ones may not have correct login protocols. If you have forgot your password, request it to be reset by contacting us.
 
+### TradeBot bugs
+
+**Please start the launcher** (err_launcher001)
+
+The launcher was detected as not being started. Make sure it is open when the bot is running.
+
+**Please launch the program from the launcher "Start" button** (err_launcher002)
+
+You must log in before launching the bot.
+
+**Config does not exist. Please log into the bot if you haven't already** (err_config001)
+
+Config files were not made, this can be caused by closing the Launcher down and reopening it while in use. This error is highly undocumented.
+
+**Screen Size Config is corrupt** (err_config002)
+
+You entered an invalid screen size. Make sure it is in the `XXXXxYYYY` format and remove any spaces.
+
+**Screen Size Config doesn't match current screen size** (err_config003)
+
+*Depreciated function, will be removed in later version or release*
+
+**Trade Hold present. Fatal error** (err_hold001)
+
+The bot detected that you have an ongoing trade that is being held, please wait for that to complete or cancel it before using the bot.
+
+**Config for [itemid] is invalid or does not exist** (ic_invalidcfg)
+
+The bot is attempting to check an item that does not have a config. Item configs are located at `C:\OpticTradeBot\config\itemconfig`. Config files are stored with the name `[itemid].bat`.
+
+**Config image for [itemid] is invalid or does not exist** (ic_invalidimage)
+
+The bot cannot find the image for the item it is checking. Images are in 24-bit BMP format (.bmp) and stored in `C:\OpticTradeBot\config\itemconfig\img_[Screen resolution]\` with the name `[itemid].bmp`.
+
+**Slot9 is NOT valid. Exiting call**
+
+This is a *normal* error message that happens at the end of an item check for a specific item.
+
+**Holdcheck timed out after [number] tries. (timed out)**
+
+This is a *normal* error message that happens if a trade hold is not found. Ignore this message.
+
+**Trade offer timed out after [number] tries. (timed out)**
+
+This is a *normal* error message that happens if a trade offer was not found.
+
