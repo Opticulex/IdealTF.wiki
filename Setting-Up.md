@@ -16,7 +16,16 @@ Do a clean install of your OS to remove any sofware or files that will slow it d
 
 ## Installing
 
-How to install the bot properly.
+How to install the bot properly and safely.
 
 ### Installation and quick setup
-Download the latest release of the bot [here](https://github.com/Opticulex/OpticTradeBot/releases). Extract the zip an move the `OpticTradeBot` folder (inside `OpticTradeBot-master`) to the `C:\` directory. [TBD Read this later I had to retype it lol]
+
+Download the latest release of the bot [here](https://github.com/Opticulex/OpticTradeBot/releases). Extract the zip an move the `OpticTradeBot` folder (inside `OpticTradeBot-master`) to the `C:\` directory. Inside the `C:\OpticTradeBot` directory should now be the folder `config`, `TradeBot.bat`, `TradeBotLauncher.exe`, `TradeBotLogin.exe`, `TradeBotBackground.exe` and `Log.txt`. The Readme and License files can be deleted. This should have installed the bot fully!
+
+### Starting up
+
+The bot is always launched from `TradeBotLauncher.exe`. Once you start it up it will take about 10 seconds to install updates. Once the message `Trade bot loaded!` is displayed, all the options will become available and you can set up. Don't rush to do stuff as even once everything seems loaded, a few sub-processes or operations may be finishing off. **Note: Do not hit 'Start' right away if it is your first use, follow the steps below**
+
+## Setting up
+
+Navigate to the 'Settings' page [To be done]
