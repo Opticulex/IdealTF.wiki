@@ -4,6 +4,7 @@ This guide will fully walk you through how to set up the bot. If you have any di
 
 **[If you have any bugs or glitches visit the troubleshooting page](https://github.com/Opticulex/OpticTradeBot/wiki/Troubleshooting)**
 
+***
 ## Things you will need
 
 All the things, such as hardware and software you will need to set up the bot.
@@ -78,3 +79,6 @@ A Chrome window should appear on your trade offer page and the bot should begin!
 ## You're done!
 
 Congrats! You now have your own fully functioning Steam trading bot! **+rep**
+
+***
+*Note: Seriously cant be asked to write up the disclaimers and stuff rn ughhh*
