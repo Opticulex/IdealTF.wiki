@@ -1,6 +1,8 @@
 # How to set up the bot!
 
-This guide will fully walk you through how to set up the bot. If you have any difficulties or simply can't be asked I can do it for you through TeamViewer. Just ask!
+This guide will fully walk you through how to set up the bot.
+
+If you have any difficulties or simply can't be asked to set it up (it's a lot of work) I can do it for you through TeamViewer. Just ask!
 
 **[If you have any bugs or glitches visit the troubleshooting page](https://github.com/Opticulex/OpticTradeBot/wiki/Troubleshooting)**
 
