@@ -1,3 +1,3 @@
 ## [Get Latest Release](https://github.com/Opticulex/OpticTradeBot/releases)
-
-Many errors and bugs are often caused by outdated versions. The bot is not designed to be backwards compatible. An automatic troubleshooter will also become available in the future.
+### [Troubleshooting](https://github.com/Opticulex/OpticTradeBot/wiki/Troubleshooting)
+### [Get an account](https://optictradebot.neocities.org/signup.html)
