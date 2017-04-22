@@ -83,4 +83,19 @@ A Chrome window should appear on your trade offer page and the bot should begin!
 Congrats! You now have your own fully functioning Steam trading bot! **+rep**
 
 ***
-*Note: Seriously cant be asked to write up the disclaimers and stuff rn ughhh*
+
+# Other Stuff
+
+A list of other stuff to enhance user experience and productivity/deployment.
+
+## Troubleshooter
+
+*// TODO: Under development*
+
+## Backup/Reset
+
+The bot can often get corrupted or various files broken by update incompatibilities and network errors (it is in early development). These crashes can ofter result in the bot requiring a reinstall or major repairs. To stop you from losing all your preferences and settings (not your account though), we've implemented a simple backup/restore feature. Simply go to `Settings > Backup/restore` in the tom menu of the launcher and select 'Backup'. Enter in the location of your backup file, which will be `C:\OpticTradeBot\config\botfiles\tools` by default and let it back up. To do reset follow the same instructions.
+
+**Warning**
+
+Backups and resets are perfectly safe but any changes done through them are irreversible. You *will* encounter startup warning on the launchers next launch due to a little completely safe bug I'm fixing. **DO NOT attempt to do a backup or reset while the bot is running, It will do a lot of bad stuff!**
