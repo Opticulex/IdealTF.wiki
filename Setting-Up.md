@@ -37,7 +37,7 @@ How to set up the bot and get it up and running.
 
 ### Login
 
-Click the 'Login' button an login with your provided details. **This is not your Steam password** If you don't have an account you can [create one here](https://IdealTF.neocities.org/signup.html). All details are encrypted. Once you loagin and the login window goes away without error you can press 'Connect' and it will connect you up. You will not need to login again ever until you press disconnect (so never, really)!
+Click the 'Login' button an login with your provided details. **(This is NOT your Steam details)** If you don't have an account you can [create one here](https://IdealTF.neocities.org/signup.html). All details are encrypted. Once you loagin and the login window goes away without error you can press 'Connect' and it will connect you up. You will not need to login again ever until you press disconnect (so never, really)!
 
 ### Setting up data and settings
 
