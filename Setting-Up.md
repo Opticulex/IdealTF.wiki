@@ -61,7 +61,7 @@ You now need to add an image for the item so it can search for it. Send a bot th
 
 Make sure you save the image as a 24-bit BMP image in `C:\IdealTF\config\itemconfig\img_[Your Resolution]\[Item ID].bmp`. And you're done!
 
-If you want to remove the item from being checked, delete it from the Item Config page and remove its code from TradeBot.bat. Only add the item Ids of items you are actually trading. If you add many unnecessary entries you will drastically slow the bot down. If you want to temporarily disable an item from being checked (but not remove it), remove both `call :itemchecker_bot` and `call :itemchecker_user` from its code snippet in `TradeBot.bat`. This will leave all the configs there, just not check the item.
+If you want to remove the item from being checked, delete it from the Item Config page and remove its code from TradeBot.bat. Only add the item Ids of items you are actually trading. If you add many unnecessary entries you will drastically slow the bot down. If you want to temporarily disable an item from being checked (but not remove it), edit the item config file and set 'bot' and 'user' to false.
 
 ## Starting up
 
