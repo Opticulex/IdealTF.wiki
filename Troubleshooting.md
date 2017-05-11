@@ -4,17 +4,9 @@ You may encounter errors or (hopefully not) bugs and glitches with the bot. Even
 
 **Tip!** Use CTRL+F to search for the error you are experiencing.
 
-## Startup bugs
+## Login errors
 
-These are bugs that occur on program startup or login.
-
-**Could not connect to server or internet**
-
-This is usually an error with your computer. Just restart the program as startup can sometimes be slow. If the error persists and does not go away, verify that the trade bot has permission to download files from the internet (not blocked by antivirus or firewall) and you have a valid connection. Also, check that [Neocities](http://status.neocitiesops.net/) is up.
-
-**Updates failed to install**
-
-This is a local error, it is not caused by the bot or servers. It's usually caused if your hard drive is slowed down by high disk usage.
+These are bugs that occur on program login.
 
 **Server is down for maintenance**
 
@@ -22,35 +14,43 @@ There is scheduled maintenance under way. If you see this error then we're proba
 
 **Could not connect to login server**
 
-This can often be caused by antivirus or firewall issues or if you click 'Start' too soon after the bot starts. Also, restart the bot and wait for it to load, then, in the top menu bar, go to `Run > Run Updates` and let it redo updates, then launch the bot. This is needed as on some slower or older systems, the bot skips updates for some bizarre reason, forcing you to do them manually. If the error persists try manually deleting `C:\OpticTradeBot\config\serverip.txt` or removing any duplicate IP entries. Also, make sure `C:\OpticTradeBot\config\botfiles\other\temp` exists. This error could just be the servers are actually down without notice.
+This can often be caused by antivirus or firewall issues or a problem with your install. Make sure `\config\botfiles\other\temp` exists and `\config\serverip.txt` exists with a valid IP (try entering it in your browser to see if it works). If the IP doesn't work it most likely means there is an unannounced server issue.
 
 **Incorrect username or password**
 
-Check your username or password carefully and try again. Make sure you have the latest version of the bot as older ones may not have correct login protocols. If you have forgot your password, request it to be reset by contacting us.
+Check your username or password carefully and try again. Usernames and passwords are case sensitive. Make sure you have the latest version of the bot as older ones may not have correct login protocols. If you have forgotten your password, request it to be reset by contacting us.
+
+**There was an error verifying your account**
+
+Something went wrong while logging in. Retry your login and wait about 10 seconds (after the login window disappears) and try again. This is an error on your side and not on any server.
 
 ## TradeBot bugs
 
 These are bugs that happen when the bot is actually running.
 
-**Please start the launcher** (err_launcher001)
+**Please start the launcher and run the bot from there** (err_launcher001)
 
 The launcher was detected as not being started. Make sure it is open when the bot is running.
 
-**Please launch the program from the launcher "Start" button** (err_launcher002)
+**Please launch the program from the launcher 'Start' button.** (err_launcher002)
 
-You must log in before launching the bot.
+You must log in and connect before launching the bot.
+
+**IdealTF or IdealTF config is not installed.** (err_launch001)
+
+The program does not appear to be correctly installed as some core files and folders are missing.
 
 **Config does not exist. Please log into the bot if you haven't already** (err_config001)
 
-Config files were not made, this can be caused by closing the Launcher down and reopening it while in use. This error is highly undocumented.
+Config files were not made, this can be caused by closing the Launcher down and reopening it while in use. This error is highly variable and can be caused by a range of file errors. Try running `\config\ITFsettingsAgent.exe` and `\config\ITFsettingsCompiler.exe` to try and fix the issue.
 
 **Screen Size Config is corrupt** (err_config002)
 
-You entered an invalid screen size. Make sure it is in the `XXXXxYYYY` format and remove any spaces.
+You entered an invalid screen size. Make sure it is in the `XXXXxYYYY` format and remove any spaces or trailing symbols (i.e. A certain bug may cause a '...' to be added to the end of your inputs).
 
 **Screen Size Config doesn't match current screen size** (err_config003)
 
-*Depreciated function, will be removed in later version or release*
+This is an unused and deprecated function, will be removed in later version or release.
 
 **Trade Hold present. Fatal error** (err_hold001)
 
@@ -58,11 +58,11 @@ The bot detected that you have an ongoing trade that is being held, please wait 
 
 **Config for [itemid] is invalid or does not exist** (ic_invalidcfg)
 
-The bot is attempting to check an item that does not have a config. Item configs are located at `C:\OpticTradeBot\config\itemconfig`. Config files are stored with the name `[itemid].bat`.
+The bot is attempting to check an item that does not have a config. Item configs are located at `\config\itemconfig`. Config files are stored with the name `[itemid].bat`.
 
 **Config image for [itemid] is invalid or does not exist** (ic_invalidimage)
 
-The bot cannot find the image for the item it is checking. Images are in 24-bit BMP format (.bmp) and stored in `C:\OpticTradeBot\config\itemconfig\img_[Screen resolution]\` with the name `[itemid].bmp`.
+The bot cannot find the image for the item it is checking. Images are in 24-bit BMP format (.bmp) and stored in `\config\itemconfig\img_[Your Screen resolution]\` with the name `[itemid].bmp`.
 
 **Slot9 is NOT valid. Exiting call**
 
