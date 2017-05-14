@@ -1,4 +1,4 @@
-There are a few commands you can execute to automate various functions such as opening trade offers, accepting declining, countering etc into your site's console.
+There are a few commands you can execute to automate various functions such as opening trade offers, accepting declining, countering etc into your site's dev console (F12/Inspect Element). This doesn't require IdealTf but could later be used to make some nice automation.
 
 ## Incoming/Sent offer page
 
