@@ -7,6 +7,7 @@ If you have any difficulties or simply can't be asked to set it up (it's a lot o
 **[If you have any bugs or glitches visit the troubleshooting page](https://github.com/Opticulex/IdealTF/wiki/Troubleshooting)**
 
 ***
+
 ## Things you will need
 
 All the things, such as hardware and software you will need to set up the bot.
@@ -20,6 +21,8 @@ The bot is fully supported and recommended to run on Windows 10 but also works o
 ### Software
 
 Do a clean install of your OS to remove any software or files that will slow it down. You will need the latest version of the [Steam Desktop Authenticator](https://github.com/Jessecar96/SteamDesktopAuthenticator/releases), [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) (recommended), [Steam](https://store.steampowered.com/about/), [AutoHotKey](https://autohotkey.com/download/) and Administrator access to the computer. It is recommended you have some firewall or antivirus installed (Avast is great).
+
+***
 
 ## Installing
 
@@ -36,6 +39,8 @@ To set up Steam Desktop Authenticator download and run the latest version and se
 ### Starting up
 
 The bot is always launched from `IdealTF Control Panel.exe`. Once you start it up it will take about 5-10 seconds to launch (auto updates). All features will be disabled as you need to log in first.
+
+***
 
 ## Setting up
 
@@ -91,6 +96,8 @@ You can also set up the bot to only be active for a set period of time (e.g. fro
 
 Pro or higher users can also opt-in to Beta Mode, allowing them to try out or use experimental or incomplete features before they are added.
 
+***
+
 ## Starting up
 
 You made it far enough to start up the bot! Read below on how to actually control it when in use.
@@ -101,7 +108,7 @@ Open a Chrome window on your trade offer page (maximised) and start the bot! To 
 
 ## You're done!
 
-Congrats! You now have your own fully functioning Steam trading bot! **+rep**
+Congrats! You now have your own fully functioning Steam trading bot! **+rep** Give yourself a pat on the back and relax 👍.
 
 ***
 
@@ -117,10 +124,12 @@ The troubleshooter/debugger is an easy way to find out problems with your bot as
 
 The bot can often get corrupted or various files broken by update incompatibilities and network errors (it is in early development). These crashes can ofter result in the bot requiring a reinstall or major repairs. To stop you from losing all your preferences and settings (not your account though), see the 'Backup' and 'Restore' buttons to backup and restore your bot.
 
+Backups are extremely useful if you want to set up multiple bots on different computers, you can even have 2 bots running on the same Steam account if you really wanted to. Simply back up your bot and navigate to `C:\ProgramData\ITFBackup` and copy that backup to a sperate computers `C:\IdealTF`, you should be up in seconds. Even the login key is stored so you don't have to log in again. (Don't directly copy the `C:\IdealTF` directory from 1 drive to the other)
+
 **Warning:** Backup and reset changes are irreversible and will directly alter your `C:\IdealTF`!
 
 ***
 
 *This wiki was last updated on 28-05-2017 and is currently accurate*
 
-*If you spot any errors or want to suggest something to be added, don't hesitate to contact us.*
+*If you spot any errors or want to suggest something be added, don't hesitate to contact us.*
