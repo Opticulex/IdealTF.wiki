@@ -4,26 +4,6 @@ You may encounter errors or (hopefully not) bugs and glitches with the bot. Even
 
 **Tip!** Use CTRL+F to search for the error you are experiencing.
 
-## Login errors
-
-These are bugs that occur on program login.
-
-**Server is down for maintenance**
-
-There is scheduled maintenance under way. If you see this error then we're probably fixing the server right at that moment! Wait a few minutes and try again. Scheduled maintenance is on Fridays and Sundays.
-
-**Could not connect to login server**
-
-This can often be caused by antivirus or firewall issues or a problem with your install. Make sure `\config\botfiles\other\temp` exists and `\config\serverip.txt` exists with a valid IP (try entering it in your browser to see if it works). If the IP doesn't work it most likely means there is an unannounced server issue.
-
-**Incorrect username or password**
-
-Check your username or password carefully and try again. Usernames and passwords are case sensitive. Make sure you have the latest version of the bot as older ones may not have correct login protocols. If you have forgotten your password, request it to be reset by contacting us.
-
-**There was an error verifying your account**
-
-Something went wrong while logging in. Retry your login and wait about 10 seconds (after the login window disappears) before pressing 'Connect'. This is an error on your side and not on any server (apart from that one time.. and that other time).
-
 ## TradeBot bugs
 
 These are bugs that happen when the bot is actually running.
@@ -96,3 +76,22 @@ This is a *normal* error message that happens if a trade hold is not found. Igno
 
 This is a *normal* error message that happens if a trade offer was not found.
 
+## Login errors (no longer supported)
+
+These are bugs that occur on program login.
+
+**Server is down for maintenance**
+
+There is scheduled maintenance under way. If you see this error then we're probably fixing the server right at that moment! Wait a few minutes and try again. Scheduled maintenance is on Fridays and Sundays.
+
+**Could not connect to login server**
+
+This can often be caused by antivirus or firewall issues or a problem with your install. Make sure `\config\botfiles\other\temp` exists and `\config\serverip.txt` exists with a valid IP (try entering it in your browser to see if it works). If the IP doesn't work it most likely means there is an unannounced server issue.
+
+**Incorrect username or password**
+
+Check your username or password carefully and try again. Usernames and passwords are case sensitive. Make sure you have the latest version of the bot as older ones may not have correct login protocols. If you have forgotten your password, request it to be reset by contacting us.
+
+**There was an error verifying your account**
+
+Something went wrong while logging in. Retry your login and wait about 10 seconds (after the login window disappears) before pressing 'Connect'. This is an error on your side and not on any server (apart from that one time.. and that other time).
