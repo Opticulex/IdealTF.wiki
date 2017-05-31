@@ -22,7 +22,7 @@ Check your username or password carefully and try again. Usernames and passwords
 
 **There was an error verifying your account**
 
-Something went wrong while logging in. Retry your login and wait about 10 seconds (after the login window disappears) and try again. This is an error on your side and not on any server (apart from that one time.. and that other time).
+Something went wrong while logging in. Retry your login and wait about 10 seconds (after the login window disappears) before pressing 'Connect'. This is an error on your side and not on any server (apart from that one time.. and that other time).
 
 ## TradeBot bugs
 
