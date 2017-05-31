@@ -1,8 +1,6 @@
 # How to set up the bot!
 
-This guide will fully walk you through how to set up the bot.
-
-If you have any difficulties or simply can't be asked to set it up (it's a lot of work) I can do it for you through TeamViewer. Just ask!
+This guide will fully walk you through how to set up the bot. Content is frequently changed/added and reviewed to make sure it is accurate and informational to the latest version.
 
 **[If you have any bugs or glitches visit the troubleshooting page](https://github.com/Opticulex/IdealTF/wiki/Troubleshooting)**
 
@@ -14,13 +12,15 @@ All the things, such as hardware and software you will need to set up the bot.
 
 ### Hardware
 
-You will need a dedicated separate device (or possibly virtual machine) with a screen that has a resolution of 1024x768 or 1366x768. If your screen resolution is higher (such as 1920x1080), you can change it in your display settings. The bot is fully supported on 1366x768 so change the resolution to that if you can. The device must have decent specs, though nothing fancy, about a minimal of 2-3GB RAM and any processor in the past 7 years or so (As long as it can load web pages fast you're ok). 
+You will need a dedicated separate device (or possibly virtual machine) with a screen that has a resolution of at least 1024x768 or 1366x768. If your screen resolution is higher (such as 1920x1080), you can change it in your display settings. The bot is fully supported on 1366x768 so change the resolution to that if you can. The device must have decent specs, though nothing fancy, about a minimal of 2-3GB RAM and any processor in the past 7 years or so (As long as it can load web pages fast you're ok). 
 
-The bot is fully supported and recommended to run on Windows 10 but also works on Windows 8/8.1 and Windows 7. The bot does **not** work on Vista or XP.
+The bot is fully supported and recommended to run on Windows 10 but also works on Windows 8/8.1 and Windows 7. The bot does **not** work on Vista or XP. Multi-monitor setups are not supported.
 
 ### Software
 
-Do a clean install of your OS to remove any software or files that will slow it down. You will need the latest version of the [Steam Desktop Authenticator](https://github.com/Jessecar96/SteamDesktopAuthenticator/releases), [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) (recommended), [Steam](https://store.steampowered.com/about/), [AutoHotKey](https://autohotkey.com/download/) and Administrator access to the computer. It is recommended you have some firewall or antivirus installed (Avast is great).
+You will need the latest version of the [Steam Desktop Authenticator](https://github.com/Jessecar96/SteamDesktopAuthenticator/releases), [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) (recommended), [Steam](https://store.steampowered.com/about/), [AutoHotKey](https://autohotkey.com/download/) and Administrator access to the computer. It is recommended you have some firewall or antivirus installed ([Avast](https://www.avast.com/) is great).
+
+For editing code files, it is recommended you use a good editor such as [Notepad++](https://notepad-plus-plus.org/) or [Sublime Text](https://www.sublimetext.com/) (both free), as certain editors such as Notepad may not see line breaks making all the code bugged and on one line.
 
 ***
 
@@ -32,13 +32,15 @@ How to install the bot properly.
 
 Download the latest release of the bot [here](https://github.com/Opticulex/IdealTF/releases). Extract the zip an move the `IdealTF` folder (inside `IdealTF-master`) to the `C:\` directory. Inside the `C:\IdealTF` directory should now be the folder `config`, `TradeBot.bat`, `IdealTF Control Panel.exe` and `Log.txt`. The Readme, License and `config.yaml` files can be deleted. This should have installed the bot fully!
 
-To set up Steam Desktop Authenticator download and run the latest version and set up your account following all the provided instructions. **MAKE SURE you write down your passkey and recovery codes once they are given!** After you have mobile auth set up on the device, navigate to `File > Settings` and Check `Periodically check for new confirmations and show a popup when they arrive`, `Check all accounts for confirmations` and `Auto-confirm trades`. Also set the interval for checking to 5 seconds. You should always run the Authenticator in the background.
+To set up Steam Desktop Authenticator download and run the latest version and set up your account following all the provided instructions. **MAKE SURE you write down your passkey and recovery codes once they are given!** After you have mobile auto set up on the device, navigate to `File > Settings` and Check `Periodically check for new confirmations and show a popup when they arrive`, `Check all accounts for confirmations` and `Auto-confirm trades`. Also, set the interval for checking to 5 seconds. You should always run the Authenticator in the background.
 
-**Note:** You will have a 15 day cooldown restriction on the bots account once you have set it up, thanks Steam.
+**Note:** You will have a 15-day trade cooldown restriction on the bots account once you have set it up, thanks, Steam.
 
 ### Starting up
 
 The bot is always launched from `IdealTF Control Panel.exe`. Once you start it up it will take about 5-10 seconds to launch (auto updates). All features will be disabled as you need to log in first.
+
+*Note: Your antivirus or Windows Firewall/SmartScreen may stop the bot from launching as it detects it as suspicious. To bypass the SmartScreen block click `More Info` and select `Run anyway`. For the technical side of things, this warning comes up because the program is unrecognised as coming from a trusted source due to a missing security certificate. I'll probably figure out how to add a certificate sometime in the future. ([VirusTotal scan](https://www.virustotal.com/en/file/136029cea80785e1a2b19140fc7973f406ee9644bb818315d669de5a8a4ab04a/analysis/1496190437/))*
 
 ***
 
@@ -48,13 +50,13 @@ How to set up the bot and get it up and running.
 
 ### Login
 
-Click the 'Login' button an login with your provided details. **(This is NOT your Steam details)** If you don't have an account you can [create one here](https://IdealTF.neocities.org/signup.html). All details and logins are securely encrypted. Once you login you can press 'Connect' and it will connect you up. You will not need to login again ever until you press disconnect (so never, really)! You should be fully loged in.
+Click the 'Login' button and login with your provided details. **(This is NOT your Steam details)** If you don't have an account you can [create one here](https://IdealTF.neocities.org/signup.html). All details and logins are securely encrypted. Once you login you can press 'Connect' and it will connect you up. You will not need to login again ever until you press disconnect (so never, really)!
 
-**Note:** If you are getting login errors, please refer to the troubleshooting wiki page.
+**Note:** If you are getting login errors, please refer to the [troubleshooting](https://github.com/IdealTF/IdealTF/wiki/Troubleshooting) wiki page.
 
 ### Setting up data and settings
 
-Navigate to the 'Settings' panel. Set the SteamID64 and display name of the bot's steam account. **This is not used to log in.** Set the resolution of the screen you are using. Now, click 'Save' to save your settings (ALWAYS press 'Save' to modify your changes as they are not automatically saved).
+Navigate to the 'Settings' panel in the control panel and set the SteamID64 and display name of the bot's steam account. Set the resolution of the screen you are using. Now, click 'Save' to save your settings (ALWAYS press 'Save' to modify your changes as they are not automatically saved).
 
 ### Detecting trade offers
 
@@ -62,13 +64,13 @@ Go to your [trade offer page](https://steamcommunity.com/my/tradeoffers) (in Chr
 
 ### Item Config
 
-Now you have the bot set up it should be able to run but it will not see items in a trade! The item config can be a very advanced thing, especially if you aren't good at programming. I'll guide you through it!
+Now you have the bot set up it should be able to run, but it will **not** see any items in a trade! The item config can be a very advanced thing but does get easy after you've done it a few times. Here is a guide through it!
 
 Click the `Item Config` button on the settings page and a window should open up. You should see five entries listed (currency and incoming offers configurations). These are protected and can not be deleted directly. You can still modify them if you want.
 
-To add an item click 'Add' and enter the ID of the item. While it is strongly recommended you use a nice and neat naming system (e.g tf_item_[itemname]_[special quality]) so that it's easy to navigate, you can use any name if you want (No spaces or special characters). Once you have entered the Item ID or name you can go on to enter the value of the item. The default system uses refined metal as a baseline (1 ref is equivalent to the value 100). You can use any other value such as Pounds, Dollars etc as long as it is an integer number (no decimals) and has no symbols (e.g. 60p () would be 60, £1 would be 100). Make sure you have the prices set correctly if you are using real-world currency! You can then set 'bot' and 'user'. Checking 'bot' makes the program check for the item in the bot's location (items you will lose in the trade) and 'user' makes it check for the item in the user location (items you will get in the trade). Selecting none of them will make the bot not search for the item.
+To add an item click 'Add' and enter the ID of the item. While it is strongly recommended you use a nice and neat naming system (e.g tf_item_[itemname]_[special quality]) so that it's easy to navigate, you can use any name if you want (No spaces or special characters). Once you have entered the Item ID or name you can go on to enter the value of the item. The default system uses refined metal as a baseline (1 ref is equivalent to the value 100, 1 scrap = 11, 1 rec = 33). You can use any other value such as Pounds, Dollars etc as long as it is an integer number (no decimals) and has no symbols (e.g. 60p would be 60, £1 would be 100). Make sure you have the prices set correctly if you are using real-world currency! You can then set 'bot' and 'user'. Checking 'bot' makes the program check for the item in the bot's location (items you will lose in the trade) and 'user' makes it check for the item in the user location (items you will get in the trade). Selecting none of them will make the bot not search for the item and can be used to disable an item from being checked temporarily.
 
-Once you finish that a window will appear with some code you need to enter. Don't get scared! Simply use the button to copy the text to clipboard and open up `TradeBot.bat` in your preferred text editor. Scroll down to about line 300 or where you see the line `:: PLACE ALL ITEM CONFIGS BELOW THIS LINE (find_item_config)`. Paste the config below the lines.
+Once you finish that a window will appear with some code you need to enter. Don't get scared! Simply copy the text to clipboard and open up `TradeBot.bat` in your preferred text editor. Scroll down to about line 300 or where you see the line `:: PLACE ALL ITEM CONFIGS BELOW THIS LINE (find_item_config)`. Paste the config below the lines.
 
 You now need to add an image for the item so it can search for it. Send a bot the trade with the items you are adding in, open up the trade (in Chrome) and wait about 10 seconds, then maximise the window. PRT SC and paste into MSPaint or other photo editor and crop the image down to just the item. [These are some good examples](http://i.imgur.com/Le56P8p.png). Remember if the item has any qualities such as renamed, painted or etc, [this area on the item](http://i.imgur.com/2dCqem2.png) may have extra icons so your image should really only be of [this area](http://i.imgur.com/vAcDYEM.png). *NOTE: Do not resize or compress the image in any way, the ImageSearch system has to be a perfect match and does not have ANY margin of error, tut tut.*
 
@@ -84,9 +86,9 @@ The level of customisation from the actual User Interface is pretty limited, onl
 
 To edit the data of coordinates for your resolution, go to `config\[YOUR RESOLUTION]_[1,2,3]cfg.bat` to change the coordinates from there. This is good if your browser or screen has different scalings of stuff. '1cfg' are the coordinates for the bot's items (top row of items, the ones the bot will lose) and '2cfg' is for the user's items (lower one next to the Accept button of a trade). '3cfg' contains the general coordinates for stuff like buttons and icons.
 
-To get the coordinates you want use the Active Window Spy tool bundled with AutoHotkey. Simply click on the window you want and go over to the image/button/asset you want and toggle WIN+A to freeze/unfreeze the coords. Use the 'Absolute' coordinates.
+To get the coordinates you want to use the Active Window Spy tool bundled with AutoHotkey. Simply click on the window you want and go over to the image/button/asset you want and toggle WIN+A to freeze/unfreeze the coords. Use the 'Absolute' coordinates.
 
-You can use the above tool to modify the coordinates of an existing resolution. If you want to add your own screen resolution to the bot you should copy an existing one and change the coordinates to that of your custom resolution (It does take a bit of time to get all of them. In the future all screen resolutions will come with its config, rather than just 2 resolutions, but it oes take a lot of time to do that).
+You can use the above tool to modify the coordinates of an existing resolution. If you want to add your own screen resolution to the bot you should copy an existing one and change the coordinates to that of your custom resolution (It does take a bit of time to get all of them. In the future all screen resolutions will come with its config, rather than just 2 resolutions, but it does take a lot of time to do that).
 
 ### Extra features
 
@@ -104,7 +106,7 @@ You made it far enough to start up the bot! Read below on how to actually contro
 
 ### Launch
 
-Open a Chrome window on your trade offer page (maximised) and start the bot! To end the bot at any time simply close down the Command Prompt window and press 'Stop' in the control panel. Just pressing stop will wait for the bot to end its current cycle and will idle itself until it is started again (may be a bit buggy so follow through with the direct Command Prompt close option instead). All actions should be logged to your Log.txt file so you can tell exactly when a trade was seen, accepted or declined and other actions (e.g. Figuring out when and where the bot crashed if it happens to do so).
+Open a Chrome window on your [trade offer page](https://steamcommunity.com/my/tradeoffers) (maximised) and start the bot! To end the bot at any time simply close down the Command Prompt window and press 'Stop' in the control panel. Just pressing stop will wait for the bot to end its current cycle and will idle itself until it is started again (may be a bit buggy so follow through with the direct Command Prompt close option instead). All actions should be logged to your Log.txt file so you can tell exactly when a trade was seen, accepted or declined and other actions (e.g. Figuring out when and where the bot crashed if it happens to do so).
 
 ## You're done!
 
@@ -118,7 +120,7 @@ A list of other stuff to enhance user experience and productivity/deployment.
 
 ### Troubleshooter/Debugger
 
-The troubleshooter/debugger is an easy way to find out problems with your bot as it checks every file, directory and config for issues and probems. It is currently uner development and will be included as a scheduled beta in 2.1.5.
+The troubleshooter/debugger is an easy way to find out problems with your bot as it checks every file, directory and config for issues and problems. It is currently under development and will be included as a scheduled beta in 2.1.5.
 
 ### Backup/Reset
 
