@@ -48,12 +48,6 @@ The bot is always launched from `IdealTF Control Panel.exe`. Once you start it u
 
 How to set up the bot and get it up and running.
 
-### Login
-
-Click the 'Login' button and login with your provided details. **(This is NOT your Steam details)** If you don't have an account you can [create one here](https://IdealTF.neocities.org/signup.html). All details and logins are securely encrypted. Once you login you can press 'Connect' and it will connect you up. You will not need to login again ever until you press disconnect (so never, really)!
-
-**Note:** If you are getting login errors, please refer to the [troubleshooting](https://github.com/IdealTF/IdealTF/wiki/Troubleshooting) wiki page.
-
 ### Setting up data and settings
 
 Navigate to the 'Settings' panel in the control panel and set the SteamID64 and display name of the bot's steam account. Set the resolution of the screen you are using. Now, click 'Save' to save your settings (ALWAYS press 'Save' to modify your changes as they are not automatically saved).
@@ -129,6 +123,15 @@ The bot can often get corrupted or various files broken by update incompatibilit
 Backups are extremely useful if you want to set up multiple bots on different computers, you can even have 2 bots running on the same Steam account if you really wanted to. Simply back up your bot and navigate to `C:\ProgramData\ITFBackup` and copy that backup to a sperate computers `C:\IdealTF`, you should be up in seconds. Even the login key is stored so you don't have to log in again. (Don't directly copy the `C:\IdealTF` directory from 1 drive to the other)
 
 **Warning:** Backup and reset changes are irreversible and will directly alter your `C:\IdealTF`!
+
+### Login (outdated)
+
+Get a newer version wothout logins and no restrictions!
+
+Click the 'Login' button and login with your provided details. **(This is NOT your Steam details)** If you don't have an account you can [create one here](https://IdealTF.neocities.org/signup.html). All details and logins are securely encrypted. Once you login you can press 'Connect' and it will connect you up. You will not need to login again ever until you press disconnect (so never, really)!
+
+**Note:** If you are getting login errors, please refer to the [troubleshooting](https://github.com/IdealTF/IdealTF/wiki/Troubleshooting) wiki page.
+
 
 ***
 
