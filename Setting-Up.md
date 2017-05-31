@@ -132,6 +132,6 @@ Backups are extremely useful if you want to set up multiple bots on different co
 
 ***
 
-*This wiki was last updated on 28-05-2017 and is currently accurate*
+*This wiki was last updated on the 31-05-2017 and is currently accurate.*
 
 *If you spot any errors or want to suggest something be added, don't hesitate to contact us.*
