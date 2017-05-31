@@ -52,6 +52,26 @@ You entered an invalid screen size. Make sure it is in the `XXXXxYYYY` format an
 
 This is an unused and deprecated function, will be removed in later version or release.
 
+**Version config error** (err_config004)
+
+Your bot's version is not set or is incorrect/corrupt. This is usually the cause of a bad installation.
+
+**Build ID config error** (err_config005)
+
+Your bot's build ID is incorrect/corrupt or not set and is caused by the same error as err_config004.
+
+**Couldn't download screen data** (err_config006)
+
+This is an unused and deprecated function, will be removed in later version or release.
+
+**Could not find screen config for screen size** (err_config007)
+
+Screen Config files (e.g. `\config\XXXXxYYYY_1cfg.bat`) are missing for the currently set resolution.
+
+**[file] is missing** (err_file001-009)
+
+The displayed file is missing and can not be found and started.
+
 **Trade Hold present. Fatal error** (err_hold001)
 
 The bot detected that you have an ongoing trade that is being held, please wait for that to complete or cancel it before using the bot.
