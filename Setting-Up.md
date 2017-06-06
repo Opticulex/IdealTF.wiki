@@ -30,7 +30,7 @@ How to install the bot properly.
 
 ### Installation and quick setup
 
-Download the latest release of the bot [here](https://github.com/Opticulex/IdealTF/releases). Extract the zip an move the `IdealTF` folder (inside `IdealTF-master`) to the `C:\` directory. Inside the `C:\IdealTF` directory should now be the folder `config`, `TradeBot.bat`, `IdealTF Control Panel.exe` and `Log.txt`. The Readme, License and `config.yaml` files can be deleted. This should have installed the bot fully!
+Download the latest release of the bot [here](https://github.com/Opticulex/IdealTF/releases). Extract the zip file and run `IdealTF.exe`. The bot will automatically install itself.
 
 To set up Steam Desktop Authenticator download and run the latest version and set up your account following all the provided instructions. **MAKE SURE you write down your passkey and recovery codes once they are given!** After you have mobile auto set up on the device, navigate to `File > Settings` and Check `Periodically check for new confirmations and show a popup when they arrive`, `Check all accounts for confirmations` and `Auto-confirm trades`. Also, set the interval for checking to 5 seconds. You should always run the Authenticator in the background.
 
@@ -38,9 +38,9 @@ To set up Steam Desktop Authenticator download and run the latest version and se
 
 ### Starting up
 
-The bot is always launched from `IdealTF Control Panel.exe`. Once you start it up it will take about 5-10 seconds to launch (auto updates). All features will be disabled as you need to log in first.
+The bot is always launched from `IdealTF.exe`.
 
-*Note: Your antivirus or Windows Firewall/SmartScreen may stop the bot from launching as it detects it as suspicious. To bypass the SmartScreen block click `More Info` and select `Run anyway`. For the technical side of things, this warning comes up because the program is unrecognised as coming from a trusted source due to a missing security certificate. I'll probably figure out how to add a certificate sometime in the future. ([VirusTotal scan](https://www.virustotal.com/en/file/136029cea80785e1a2b19140fc7973f406ee9644bb818315d669de5a8a4ab04a/analysis/1496190437/))*
+*Note: Your antivirus or Windows Firewall/SmartScreen may stop the bot from launching as it detects it as suspicious. To bypass the SmartScreen block click `More Info` and select `Run anyway`. *For the technical side of things, this warning comes up because the program is unrecognised as coming from a trusted source due to a missing security certificate. I'll probably figure out how to add a certificate sometime in the future. ([VirusTotal scan](https://www.virustotal.com/en/file/136029cea80785e1a2b19140fc7973f406ee9644bb818315d669de5a8a4ab04a/analysis/1496190437/))*
 
 ***
 
