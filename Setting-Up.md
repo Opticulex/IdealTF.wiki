@@ -135,6 +135,6 @@ Click the 'Login' button and login with your provided details. **(This is NOT yo
 
 ***
 
-*This wiki was last updated on the 31-05-2017 and is currently accurate.*
+*This wiki was last updated on the 06-06-2017 and is currently accurate.*
 
 *If you spot any errors or want to suggest something be added, don't hesitate to contact us.*
